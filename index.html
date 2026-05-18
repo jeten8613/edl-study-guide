@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>EDL Theories, Frameworks, and Scholars</title>
+    <link rel="stylesheet" href="styles.css?v=5">
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="topbar-inner">
+        <div class="title-block">
+          <p class="eyebrow">Study Guide</p>
+          <h1>EDL Theories, Frameworks, and Scholars</h1>
+          <p class="subtitle">A searchable comp exam workspace for frameworks, scholars, courses, media, and source articles.</p>
+        </div>
+        <div class="source-links" aria-label="Drive source links">
+          <a href="https://docs.google.com/spreadsheets/d/1wn_BWuq4_fWelGVZYV4xpXP4AA3zP_qwmGgM4q7Rehk/edit?usp=drivesdk" target="_blank" rel="noreferrer">Curriculum Map</a>
+          <a href="https://drive.google.com/drive/folders/1UET3T456yW5IFEBCpdGgxps32CfXciKv" target="_blank" rel="noreferrer">EDL Folder</a>
+        </div>
+      </div>
+
+      <div class="tool-row" aria-label="Study guide controls">
+        <label class="search-wrap">
+          <span class="search-label">Search</span>
+          <input id="searchInput" type="search" placeholder="Find a scholar, framework, course, or keyword" autocomplete="off">
+        </label>
+        <div class="tab-group" role="tablist" aria-label="Views">
+          <button type="button" class="tab-button is-active" data-tab="frameworks">Frameworks</button>
+          <button type="button" class="tab-button" data-tab="authors">Scholars</button>
+          <button type="button" class="tab-button" data-tab="compare">Compare</button>
+        </div>
+        <button type="button" id="favoritesOnly" class="ghost-button">Favorites</button>
+      </div>
+
+      <div id="courseFilters" class="course-filters" aria-label="Course filters"></div>
+    </header>
+
+    <main id="appRoot" class="app-root" aria-live="polite"></main>
+
+    <script src="app.js?v=7"></script>
+  </body>
+</html>
